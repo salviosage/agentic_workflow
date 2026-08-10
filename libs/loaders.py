@@ -1,6 +1,6 @@
 from typing import List
 import pdfplumber
-from lib.documents import Corpus, Document
+from documents import Corpus, Document
 
 class PDFLoader:
     """

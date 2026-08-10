@@ -9,7 +9,7 @@ class Document:
     content:str = field(default_factory=str)
     metadata: Dict[str, Any] = None
 
-class CorPus(MutableSequence):
+class Corpus(MutableSequence):
     def __init__(self, documents: Optional[List[Document]] = None):
         self._documents = documents or []
 
